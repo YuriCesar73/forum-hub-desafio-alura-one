@@ -78,6 +78,12 @@ spring.flyway.enabled=true
   PUT /topicos
 ```
 
+#### Remove um tópico
+
+```http
+  DELETE /topicos
+```
+
 
 #### Cria um usuário
 
