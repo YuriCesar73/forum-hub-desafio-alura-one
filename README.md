@@ -60,7 +60,7 @@ spring.flyway.enabled=true
 
 #### Retorna um tópico específico
 ```http
-  GET /topicos/${id}
+  GET /topicos/{id}
 ```
 
 
@@ -81,7 +81,7 @@ spring.flyway.enabled=true
 #### Remove um tópico
 
 ```http
-  DELETE /topicos
+  DELETE /topicos/{ID}
 ```
 
 
